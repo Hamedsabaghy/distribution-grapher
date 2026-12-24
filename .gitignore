@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+
+# logs
+*.log*
+
+# environment files
+.env*
+
+# local and system files
+.vercel
+.DS_Store
+Thumbs.db
+next-env.d.ts
+*.tsbuildinfo
